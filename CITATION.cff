@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite the article below."
+title: "WikiFa: a Persian table-to-text dataset"
+type: dataset
+repository-code: "https://github.com/MannXo/WikiFa"
+authors:
+  - family-names: Mohammadalizadeh
+    given-names: Parman
+    orcid: "https://orcid.org/0009-0000-4137-8956"
+  - family-names: Safari
+    given-names: Leila
+    orcid: "https://orcid.org/0000-0002-2872-0937"
+preferred-citation:
+  type: article
+  title: "A Novel Benchmark for Persian Table-to-Text Generation: A New Dataset and Baseline Experiments"
+  authors:
+    - family-names: Mohammadalizadeh
+      given-names: Parman
+      orcid: "https://orcid.org/0009-0000-4137-8956"
+    - family-names: Safari
+      given-names: Leila
+      orcid: "https://orcid.org/0000-0002-2872-0937"
+  journal: "ACM Transactions on Asian and Low-Resource Language Information Processing"
+  volume: 24
+  issue: 8
+  start: 1
+  end: 17
+  year: 2025
+  doi: "10.1145/3748648"
+  publisher:
+    name: "Association for Computing Machinery"
