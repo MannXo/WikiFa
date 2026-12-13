@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "If you use this dataset, please cite the article below."
 title: "WikiFa: a Persian table-to-text dataset"
 type: dataset
+license: CC-BY-SA-4.0
 repository-code: "https://github.com/MannXo/WikiFa"
 authors:
   - family-names: Mohammadalizadeh

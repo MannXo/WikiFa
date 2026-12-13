@@ -4,6 +4,10 @@ The corresponding descriptive texts demonstrate how such tables can be expressed
 
 We provide the dataset in easy-to-parse JSON format as well as accompanying source code to load and analyze the examples. Potential applications include automatic descriptive writing, summarization systems, assistive interfaces, and more. This contribution helps close the gap between English and Persian data-driven language generation capabilities.
 
+## License
+
+The dataset is released under the [Creative Commons Attribution-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/) licence (see [LICENSE](LICENSE)). The texts are derived from Persian Wikipedia, whose content is licensed under CC BY-SA 4.0; adaptations of the dataset must carry the same licence and credit both this dataset and Wikipedia.
+
 ## Citation
 
 If you use this dataset, please cite the paper (see also [CITATION.cff](CITATION.cff)):
